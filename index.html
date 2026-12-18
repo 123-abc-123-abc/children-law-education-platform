@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>儿童法治教育智能资源平台 · 演示原型</title>
+<meta name="description" content="面向7—12岁儿童的普法智能资源平台演示原型：认知转译、求助表达、供给适配、协同回应。">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2312355B'/%3E%3Cpath d='M12 4 6 6.3v4.6c0 3.8 2.5 7 6 8.6 3.5-1.6 6-4.8 6-8.6V6.3L12 4Z' fill='none' stroke='%23fff' stroke-width='1.4'/%3E%3Cpath d='M12 8v6M9 10h6' stroke='%23F3D18A' stroke-width='1.3' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.8 4.9 5.5v5.3c0 4.4 2.9 8.2 7.1 10.1 4.2-1.9 7.1-5.7 7.1-10.1V5.5L12 2.8Z" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><path d="M12 7.3v8.1M8.5 9.6h7" stroke="#F3D18A" stroke-width="1.3" stroke-linecap="round"/><path d="M8.5 9.6 7 12.2h3L8.5 9.6Zm7 0L14 12.2h3l-1.5-2.6Z" stroke="#F3D18A" stroke-width="1.15" stroke-linejoin="round"/></svg></span>
+      <span>
+        <span class="brand-name">儿童法治教育智能资源平台</span>
+        <span class="brand-sub" style="display:block">AI + LAW · DEMO PROTOTYPE</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="active">首页</a>
+      <a href="cognitive.html">认知转译</a>
+      <a href="express.html">求助表达</a>
+      <a href="resource.html">供给适配</a>
+      <a href="respond.html">协同回应</a>
+      <a href="boundary.html" class="nav-edge">边界与审核</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">7—12岁儿童普法 · 人工智能 + 法学</div>
+        <h1>儿童法治教育<br><span class="accent">智能资源平台</span></h1>
+        <p class="lead">把法条转成孩子听得懂的话，把求助练成说出口的三句话，把适龄资源按年龄分开摆好，把风险从屏幕里接回大人手中。</p>
+        <div class="hero-chips">
+          <span class="chip">认知转译</span><span class="chip">求助表达</span><span class="chip">供给适配</span><span class="chip">协同回应</span>
+        </div>
+        <div class="hero-note">
+          <span>ⓘ</span>
+          <span><b>演示原型说明：</b>本平台为多模块界面与脚本示例，用于呈现“人工智能+法学”的四类应用路径；尚未接入真实大模型，也未开展试点验证。调研中，<b>38.1%</b> 的儿童把“知识太难，听不懂”列为学习困难首位。</span>
+        </div>
+      </div>
+
+      <div class="module-panel">
+        <div class="module-panel-head">
+          <span>平 台 四 模 块</span><em>点击进入演示</em>
+        </div>
+        <div class="mp-grid">
+          <a class="mp-tile mp-cog" href="cognitive.html">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5c2.6-.8 5.2-.5 8 1.2 2.8-1.7 5.4-2 8-1.2v11c-2.6-.8-5.2-.5-8 1.2-2.8-1.7-5.4-2-8-1.2v-11Z"/><path d="M12 6.7v11"/><path d="M7 9.5h2.2M7 12.5h2.2M14.8 9.5H17M14.8 12.5H17"/></svg></span>
+            <h3>认知转译</h3>
+            <p>法条转译对照 · 情境闯关 · 即时解释</p>
+            <span class="go">进入模块 →</span>
+          </a>
+          <a class="mp-tile mp-exp" href="express.html">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.2A2.2 2.2 0 0 1 6.7 4h6.6a2.2 2.2 0 0 1 2.2 2.2v5.1a2.2 2.2 0 0 1-2.2 2.2H9.2L5.8 16v-2.5h-.1a1.2 1.2 0 0 1-1.2-1.2V6.2Z"/><path d="M9 8.3h4.2M9 11h2.8"/><path d="M15.6 18.6c1.7 0 3.2-.8 3.9-2.1"/></svg></span>
+            <h3>求助表达</h3>
+            <p>对话入口 · 求助三句话训练 · 低识字可用</p>
+            <span class="go">进入模块 →</span>
+          </a>
+          <a class="mp-tile mp-res" href="resource.html">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="11.5" rx="2.2"/><path d="M10 8.2l4 2.55-4 2.55V8.2Z"/><path d="M8 20h8"/></svg></span>
+            <h3>供给适配</h3>
+            <p>7—9岁 / 10—12岁分级 · 短视频 / 漫画 / 问答</p>
+            <span class="go">进入模块 →</span>
+          </a>
+          <a class="mp-tile mp-rsp" href="respond.html">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 5.2 5.8v5.1c0 4.3 2.8 8 6.8 9.7 4-1.7 6.8-5.4 6.8-9.7V5.8L12 3.2Z"/><path d="M8.6 12h1.6l1-2.4 1.6 4.3 1-1.9h1.6"/></svg></span>
+            <h3>协同回应</h3>
+            <p>风险提示 · 转介清单 · 回访提醒 · 后台记录</p>
+            <span class="go">进入模块 →</span>
+          </a>
+        </div>
+        <div class="mp-foot"><b>先接情绪</b><i>›</i><b>再判对错</b><i>›</i><b>后补法条</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四重难点 → 四类AI路径 -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">从 问 题 到 路 径</div>
+          <h2>四重难点，对应四类人工智能应用路径</h2>
+        </div>
+        <p class="sub">平台不替代法律判断，也不把孩子交给算法独自处理；每一类路径都只做“衔接”这一段：转得懂、说得清、供给对、接得住。</p>
+      </div>
+
+      <div class="diff-grid">
+        <article class="diff-card c-cog">
+          <div class="num">难 点 01</div>
+          <h3>认知转译</h3>
+          <p class="diff">法条以概括、否定、条件式表述写成，孩子“记得住、听不懂”。</p>
+          <div class="ai-label">AI 能做的三件事</div>
+          <ul>
+            <li>法条转译对照（保留法义）</li>
+            <li>情境题库与闯关练习</li>
+            <li>答对答错都给出解释</li>
+          </ul>
+          <div class="card-foot"><a class="enter" href="cognitive.html">查看认知转译演示 →</a></div>
+        </article>
+
+        <article class="diff-card c-exp">
+          <div class="num">难 点 02</div>
+          <h3>求助表达</h3>
+          <p class="diff">四成多孩子绕开成年人解决；不是不会说，是开口成本太高。</p>
+          <div class="ai-label">AI 能做的三件事</div>
+          <ul>
+            <li>低门槛对话入口（可不打字）</li>
+            <li>“求助三句话”分步训练</li>
+            <li>先共情承接，再给行动建议</li>
+          </ul>
+          <div class="card-foot"><a class="enter" href="express.html">查看求助表达演示 →</a></div>
+        </article>
+
+        <article class="diff-card c-res">
+          <div class="num">难 点 03</div>
+          <h3>供给适配</h3>
+          <p class="diff">读本太厚、讲座太短、学习机内容不分龄，孩子手边缺少“刚刚好”的资源。</p>
+          <div class="ai-label">AI 能做的三件事</div>
+          <ul>
+            <li>7—9岁 / 10—12岁分级资源库</li>
+            <li>短视频 · 漫画 · 问答卡 · 语音故事</li>
+            <li>同一主题，两种年龄版本</li>
+          </ul>
+          <div class="card-foot"><a class="enter" href="resource.html">查看供给适配演示 →</a></div>
+        </article>
+
+        <article class="diff-card c-rsp">
+          <div class="num">难 点 04</div>
+          <h3>协同回应</h3>
+          <p class="diff">孩子开了口，却被“再等等”“已经批评过了”挡回来；风险停在屏幕里。</p>
+          <div class="ai-label">AI 能做的三件事</div>
+          <ul>
+            <li>风险提示：AI 初判 + 人工复核</li>
+            <li>转介清单与回访提醒</li>
+            <li>后台记录，可追溯、可回访</li>
+          </ul>
+          <div class="card-foot"><a class="enter" href="respond.html">查看协同回应演示 →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 原则 -->
+  <section class="section" style="padding-top:6px;">
+    <div class="wrap">
+      <div class="principle">
+        <div>
+          <div class="kicker">交 互 的 顺 序 不 能 颠 倒</div>
+          <div class="p-flow">
+            <span class="p-step"><i>1</i>先接情绪</span><span class="p-arrow">→</span>
+            <span class="p-step"><i>2</i>再判对错</span><span class="p-arrow">→</span>
+            <span class="p-step"><i>3</i>后补法条</span>
+          </div>
+          <p>孩子说“有人一直摸我”，第一句不是背法条，而是“这不是你的错，你现在安全吗”。规则要在他被接住之后，才进得去；每一条回答都要有法条依据，但法律只答有依据的话，拿不准就转人工。</p>
+        </div>
+        <p class="quote">“孩子问的往往是‘我该怎么办’，而不是‘这算不算违法’。<br>所以平台先给行动，再给依据。”<small>—— 来自调研访谈的观察</small></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 边界摘要 -->
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">功 能 边 界</div>
+          <h2>能做什么，不做什么</h2>
+        </div>
+        <a class="link-more" href="boundary.html">查看完整《功能边界与审核说明》→</a>
+      </div>
+      <div class="bound-grid">
+        <div class="bound-card"><span class="bic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 5 6.2v5.2c0 4.2 2.8 7.8 7 9.5 4.2-1.7 7-5.3 7-9.5V6.2L12 3.5Z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></span><div><h4>法律专家 + 社工双线审核</h4><p>法律组管“说得对不对”，社工组管“说得合不合适”，任一方不通过即退回。</p></div></div>
+        <div class="bound-card"><span class="bic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="2.6"/><path d="M4.2 18.5c.4-2.8 2.3-4.3 4.8-4.3s4.4 1.5 4.8 4.3"/><path d="M15.5 7.2h4.3M17.65 5.05v4.3"/></svg></span><div><h4>7—9岁 / 10—12岁 分级</h4><p>按识字量、句长与抽象概念数量分档，不把成人法条直接下放给孩子。</p></div></div>
+        <div class="bound-card"><span class="bic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v-1a8 8 0 0 1 16 0v1"/><rect x="3.2" y="11.5" width="3.6" height="6.2" rx="1.6"/><rect x="17.2" y="11.5" width="3.6" height="6.2" rx="1.6"/><path d="M19 17.7c0 1.7-1.6 2.6-4.2 2.6"/></svg></span><div><h4>低识字用语音和图卡</h4><p>以语音为主要输入输出，配合图卡与短句，不依赖打字和长阅读。</p></div></div>
+        <div class="bound-card"><span class="bic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 5 6.2v5.2c0 4.2 2.8 7.8 7 9.5 4.2-1.7 7-5.3 7-9.5V6.2L12 3.5Z"/><path d="M12 8v4.2M12 15.4v.2"/></svg></span><div><h4>高风险一律转成人</h4><p>涉及侵害、威胁、诱骗等，不继续由 AI 处理；按强制报告规定由负有义务的主体报告。</p></div></div>
+      </div>
+      <div class="footnote"><span>※</span><span><b>口径说明：</b>本平台为演示原型，页面内所有对话、案例编号与后台记录均为脚本或模拟数据，不含真实儿童信息，也不构成试点效果数据。涉及未成年人保护的事项，以现行法律法规与专业人员判断为准。</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <div class="fbrand"><span class="mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M12 3 5.4 5.6v5c0 4.1 2.7 7.6 6.6 9.3 3.9-1.7 6.6-5.2 6.6-9.3v-5L12 3Z" stroke="#fff" stroke-width="1.4"/><path d="M12 7.6v7.2M8.9 9.7h6.2" stroke="#F3D18A" stroke-width="1.3" stroke-linecap="round"/></svg></span>儿童法治教育智能资源平台</div>
+      <p style="margin-top:8px">7—12岁儿童普法 · 人工智能 + 法学 · 公益演示原型。当前为界面与脚本示例，尚未开展试点验证；示例内容须经“法律专家+社工”双线审核后方可入库。本平台不替代家长、教师与专业机构的判断。</p>
+    </div>
+    <div class="fl">安徽农业大学「儿童普法最后一公里」调研团队 · 2026</div>
+  </div>
+</footer>
+</body>
+</html>

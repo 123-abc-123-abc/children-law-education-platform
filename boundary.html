@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>功能边界与审核说明 · 儿童法治教育智能资源平台</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="ac-cog">
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.8 4.9 5.5v5.3c0 4.4 2.9 8.2 7.1 10.1 4.2-1.9 7.1-5.7 7.1-10.1V5.5L12 2.8Z" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><path d="M12 7.3v8.1M8.5 9.6h7" stroke="#F3D18A" stroke-width="1.3" stroke-linecap="round"/><path d="M8.5 9.6 7 12.2h3L8.5 9.6Zm7 0L14 12.2h3l-1.5-2.6Z" stroke="#F3D18A" stroke-width="1.15" stroke-linejoin="round"/></svg></span>
+      <span><span class="brand-name">儿童法治教育智能资源平台</span><span class="brand-sub" style="display:block">AI + LAW · DEMO PROTOTYPE</span></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="cognitive.html">认知转译</a>
+      <a href="express.html">求助表达</a>
+      <a href="resource.html">供给适配</a>
+      <a href="respond.html">协同回应</a>
+      <a href="boundary.html" class="nav-edge active">边界与审核</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-end">
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="crumb"><a href="index.html">首页</a><span>/</span>边界与审核</div>
+      <div class="hero-tag">功能边界 · 审核机制</div>
+      <h1>功能边界与审核说明</h1>
+      <p class="lead">一个面向儿童的智能平台，必须先说清“不做什么”。以下六条是本平台的设计边界，也是内容能否入库、风险如何转出的判断依据。</p>
+    </div>
+  </section>
+
+  <section style="padding:4px 0 6px;">
+    <div class="wrap">
+      <div class="bnd-grid">
+        <div class="bnd-card"><span class="bnum">1</span><div><h3>法律专家 + 社工，双线审核</h3><p><b>法律线</b>（法学教师、执业律师）审核法条引用是否准确、转译是否保留适用条件与例外；<b>社工线</b>（儿童社工、心理或家庭教育专业人员）审核语气、内容与年龄是否适宜。任一方不通过即退回修改；审核记录随知识库版本留存，每季度专家巡检更新。</p></div></div>
+        <div class="bnd-card"><span class="bnum">2</span><div><h3>7—9岁 / 10—12岁，分级供给</h3><p>7—9岁以语音、图卡、短句为主，每屏一句话；10—12岁增加漫画、问答与短视频，可引入“同意”“肖像”“欺凌”等概念。<b>不把成人法条直接下放</b>，也不向儿童展开罪名、量刑与责任比例。</p></div></div>
+        <div class="bnd-card"><span class="bnum">3</span><div><h3>低识字儿童也能用</h3><p><b>语音优先、图卡辅助、短句表达</b>：不要求孩子打字，不要求长阅读；关键内容都有“听一遍”，求助句式用点选图卡也能拼出来。</p></div></div>
+        <div class="bnd-card"><span class="bnum">4</span><div><h3>高风险一律转成人，按强制报告处理</h3><p>涉及侵害、威胁、恐吓、诱骗、自伤他伤等线索时，停止普通对话，明确告诉孩子“我会请社工老师来帮你”，<b>转人工复核</b>；由负有报告义务的主体按《未成年人保护法》第十一条向公安、民政、教育等部门报告，紧急情况拨 110。<b>AI 不自行认定，也不自行对外报警。</b></p></div></div>
+        <div class="bnd-card"><span class="bnum">5</span><div><h3>隐私匿名化，最小必要</h3><p>演示原型<b>不采集任何真实个人信息</b>。真实运行时只采集最小必要信息，使用去标识化编号，不采集精确位置、人脸与声纹；普通倾诉短期留存、不用于模型训练；分级授权、可撤回。</p></div></div>
+        <div class="bnd-card"><span class="bnum">6</span><div><h3>不替代家长、教师与专业判断</h3><p>平台只做<b>入口与衔接</b>：不诊断、不给个别法律结论、不评价孩子的家庭；拿不准就转人工。孩子最终需要的，是身边真实的大人。</p></div></div>
+      </div>
+
+      <div class="honest">
+        <div class="honest-card do">
+          <h4>✓ 目前已做（演示原型范围）</h4>
+          四模块网页界面与交互脚本；法条转译示例、情境题库与“求助三句话”训练；7—9岁 / 10—12岁资源样例与后台流转示意；2 个图标方案与小程序界面草图。
+        </div>
+        <div class="honest-card not">
+          <h4>◷ 尚未开展（下一阶段验证）</h4>
+          真实大模型接入与回答准确性测试；双审流程的实操记录与版本巡检；社区、学校小规模试点及儿童、家长使用测试；内容正式入库与效果评估。<b>本阶段不提供任何试点数据。</b>
+        </div>
+      </div>
+
+      <div class="footnote"><span>※</span><span><b>口径说明：</b>本页为演示原型的功能边界与审核说明，不构成正式法律意见；涉及未成年人保护的具体事项，以现行法律法规及专业人员判断为准。参考：《未成年人保护法》第十一条、《生成式人工智能服务管理暂行办法》《个人信息保护法》相关原则。</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <div class="fbrand"><span class="mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M12 3 5.4 5.6v5c0 4.1 2.7 7.6 6.6 9.3 3.9-1.7 6.6-5.2 6.6-9.3v-5L12 3Z" stroke="#fff" stroke-width="1.4"/><path d="M12 7.6v7.2M8.9 9.7h6.2" stroke="#F3D18A" stroke-width="1.3" stroke-linecap="round"/></svg></span>儿童法治教育智能资源平台</div>
+      <p style="margin-top:8px">7—12岁儿童普法 · 人工智能 + 法学 · 公益演示原型。当前为界面与脚本示例，尚未开展试点验证。</p>
+    </div>
+    <div class="fl">安徽农业大学「儿童普法最后一公里」调研团队 · 2026</div>
+  </div>
+</footer>
+</body>
+</html>

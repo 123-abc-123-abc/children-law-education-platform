@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>协同回应 · 儿童法治教育智能资源平台</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="ac-rsp">
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.8 4.9 5.5v5.3c0 4.4 2.9 8.2 7.1 10.1 4.2-1.9 7.1-5.7 7.1-10.1V5.5L12 2.8Z" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><path d="M12 7.3v8.1M8.5 9.6h7" stroke="#F3D18A" stroke-width="1.3" stroke-linecap="round"/><path d="M8.5 9.6 7 12.2h3L8.5 9.6Zm7 0L14 12.2h3l-1.5-2.6Z" stroke="#F3D18A" stroke-width="1.15" stroke-linejoin="round"/></svg></span>
+      <span><span class="brand-name">儿童法治教育智能资源平台</span><span class="brand-sub" style="display:block">AI + LAW · DEMO PROTOTYPE</span></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="cognitive.html">认知转译</a>
+      <a href="express.html">求助表达</a>
+      <a href="resource.html">供给适配</a>
+      <a href="respond.html" class="active">协同回应</a>
+      <a href="boundary.html" class="nav-edge">边界与审核</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-end">
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="crumb"><a href="index.html">首页</a><span>/</span>协同回应</div>
+      <div class="hero-tag">模块四 · 协同回应</div>
+      <h1>协同回应：让风险从屏幕里<em>回到大人手里</em></h1>
+      <p class="lead">AI 只做第一道提示与留痕：把孩子的求助转成成人看得懂的风险提示，交给社工复核，按需转介、按时回访，并把每一次处置记录在案。</p>
+    </div>
+  </section>
+
+  <section style="padding:6px 0 4px;">
+    <div class="wrap">
+      <div class="sim-banner"><i>模拟演示</i><span>后台演示界面：以下编号、时间与流转状态均为模拟数据，不含真实儿童信息，不代表试点记录或实际处置结果。</span></div>
+
+      <div class="rsp-grid">
+        <!-- 风险提示 -->
+        <div class="alert-card">
+          <div class="alert-head">
+            <span class="at"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 5 6.2v5.2c0 4.2 2.8 7.8 7 9.5 4.2-1.7 7-5.3 7-9.5V6.2L12 3.5Z"/><path d="M12 8v4.4M12 15.6v.2"/></svg>风险提示卡</span>
+            <span class="lvl">AI 初判：高危 · 待人工复核</span>
+          </div>
+          <div class="alert-body">
+            <dl class="kv">
+              <dt>模拟编号</dt><dd class="deep">M-2026-017（模拟）</dd>
+              <dt>触发来源</dt><dd>求助表达 · 对话入口（脚本演示）</dd>
+              <dt>线索关键词</dt><dd>“陌生人”＋“连续跟着”＋“不要告诉大人”</dd>
+              <dt>儿童表述</dt><dd>“有个不认识的人连续几天在校门口跟着我，还让我别告诉爸爸。”</dd>
+              <dt>初判说明</dt><dd>命中“尾随＋要求保密”组合，系统不向孩子显示等级，直接转社工人工复核。</dd>
+            </dl>
+            <div class="alert-tip"><b>给大人的提示：</b>先确认孩子此刻是否安全；上下学尽量结伴，联系学校保卫处与社区儿童主任；紧急情况立即拨打 110。不要责怪孩子“为什么现在才说”。</div>
+            <div class="alert-foot">
+              <span class="status">✓ 已推送社工复核（模拟）</span>
+              <span class="mini" style="font-size:11.5px;color:var(--muted)">AI 只提示，不判定、不自行对外报警</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 转介清单 -->
+        <div class="panel">
+          <div class="panel-head">
+            <h2>转介清单 · 按需选择</h2>
+            <span class="mini">是否转介由社工与监护人商定</span>
+          </div>
+          <div class="refer-list">
+            <div class="refer-item done"><span class="cb">✓</span><span class="rn">紧急危险</span><span class="rd">人身安全受威胁或正在遭受侵害</span><span class="num">110</span></div>
+            <div class="refer-item done"><span class="cb">✓</span><span class="rn">青少年服务</span><span class="rd">心理支持、权益咨询与个案转介</span><span class="num">12355</span></div>
+            <div class="refer-item done"><span class="cb">✓</span><span class="rn">学校保护</span><span class="rd">班主任 / 德育处：校园与上下学路线安全</span><span class="num">校内</span></div>
+            <div class="refer-item"><span class="cb"></span><span class="rn">社区保护</span><span class="rd">社区儿童主任：联系监护人、日常随访</span><span class="num">社区</span></div>
+            <div class="refer-item"><span class="cb"></span><span class="rn">法律援助</span><span class="rd">由监护人申请法律咨询与援助</span><span class="num">12348</span></div>
+            <div class="refer-item"><span class="cb"></span><span class="rn">妇联维权</span><span class="rd">涉及家庭内侵害线索时转介</span><span class="num">12338</span></div>
+          </div>
+          <div class="tl-wrap">
+            <div class="panel-head" style="border-top:1px solid var(--line-2);border-bottom:none;padding-bottom:6px;">
+              <h2>回访提醒</h2><span class="mini">按风险等级设置 · 演示流程</span>
+            </div>
+            <div class="timeline">
+              <div class="tl-item"><span class="tl-dot"></span><div class="tl-time">2 小时内</div><div class="tl-desc">社工电话联系监护人，确认孩子当下安全</div></div>
+              <div class="tl-item"><span class="tl-dot"></span><div class="tl-time">24 小时内</div><div class="tl-desc">经监护人同意，向班主任、社区儿童主任同步必要信息</div></div>
+              <div class="tl-item"><span class="tl-dot"></span><div class="tl-time">第 3 日</div><div class="tl-desc">回访孩子状态与处置进展</div></div>
+              <div class="tl-item"><span class="tl-dot"></span><div class="tl-time">第 7 日</div><div class="tl-desc">复核记录：结案或继续跟进</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 后台记录 -->
+      <div class="panel records">
+        <div class="panel-head">
+          <h2>后台记录 · 分级处置留痕</h2>
+          <span class="mini">演示数据 · 去标识化编号 · 分级授权</span>
+        </div>
+        <table>
+          <thead><tr><th>模拟编号</th><th>来源</th><th>风险级别</th><th>当前状态</th><th>复核角色</th><th>回访节点</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">M-2026-017（模拟）</td><td>对话入口</td><td><span class="badge-soft bs-high">高危 · 人工复核</span></td><td>社工已接单，已转介学校与 12355（模拟）</td><td>儿童社工</td><td>2 小时内</td></tr>
+            <tr><td class="mono">M-2026-016（模拟）</td><td>对话入口</td><td><span class="badge-soft bs-mid">中危 · 关注项</span></td><td>建议告知监护人，纳入回访（模拟）</td><td>儿童社工</td><td>第 3 日</td></tr>
+            <tr><td class="mono">M-2026-015（模拟）</td><td>情境闯关</td><td><span class="badge-soft bs-low">低危 · 普通倾诉</span></td><td>仅记录，不推送、不惊动（模拟）</td><td>系统留存</td><td>无需回访</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="footnote"><span>※</span><span><b>边界与隐私说明：</b>本页为后台流程示意，全部记录均为编造的模拟条目，不对应任何真实儿童。真实运行遵循最小必要与去标识化原则，仅授权角色可见；强制报告义务由依法负有义务的主体（如密切接触未成年人的单位及其工作人员）按《未成年人保护法》第十一条履行，平台只做提示、留痕与协助转介。实际流转效率与回访效果属于下一阶段验证内容，本页不提供任何试点数据。</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <div class="fbrand"><span class="mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M12 3 5.4 5.6v5c0 4.1 2.7 7.6 6.6 9.3 3.9-1.7 6.6-5.2 6.6-9.3v-5L12 3Z" stroke="#fff" stroke-width="1.4"/><path d="M12 7.6v7.2M8.9 9.7h6.2" stroke="#F3D18A" stroke-width="1.3" stroke-linecap="round"/></svg></span>儿童法治教育智能资源平台</div>
+      <p style="margin-top:8px">7—12岁儿童普法 · 人工智能 + 法学 · 公益演示原型。当前为界面与脚本示例，尚未开展试点验证。</p>
+    </div>
+    <div class="fl">安徽农业大学「儿童普法最后一公里」调研团队 · 2026</div>
+  </div>
+</footer>
+</body>
+</html>
